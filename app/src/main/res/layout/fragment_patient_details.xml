@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvDetailsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Patient Details"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/tvDetailsName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Name:"
+            android:textSize="18sp"
+            android:padding="16dp"
+            android:background="#EEEEEE"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvDetailsRoom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Room:"
+            android:textSize="18sp"
+            android:padding="16dp"
+            android:background="#EEEEEE"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvDetailsAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Age:"
+            android:textSize="18sp"
+            android:padding="16dp"
+            android:background="#EEEEEE"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvDetailsRisk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Risk level:"
+            android:textSize="18sp"
+            android:padding="16dp"
+            android:background="#EEEEEE"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvDetailsNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Notes:"
+            android:textSize="18sp"
+            android:padding="16dp"
+            android:background="#EEEEEE"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/tvPatientTasksTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Related Tasks"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvPatientTasksList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No tasks for this patient yet"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:background="#EEEEEE"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnEditPatientDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Patient"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnBackToPatients"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back to Patients" />
+
+    </LinearLayout>
+
+</ScrollView>

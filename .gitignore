@@ -1,0 +1,27 @@
+# Gradle / build files
+.gradle/
+build/
+app/build/
+
+# Local computer settings
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Signing / keys - VERY IMPORTANT
+*.jks
+*.keystore
+key.properties
+
+# Environment files
+.env
+app/google-services.json

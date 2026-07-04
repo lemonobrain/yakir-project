@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/patientsFragment"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Patients" />
+
+    <item
+        android:id="@+id/shiftsFragment"
+        android:icon="@drawable/ic_task_24"
+        android:title="Tasks" />
+
+    <item
+        android:id="@+id/shiftLogsFragment"
+        android:icon="@drawable/ic_shift_24"
+        android:title="Shifts" />
+
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Profile" />
+
+</menu>

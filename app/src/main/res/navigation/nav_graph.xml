@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.loran.shiftcaremanager.ui.login.LoginFragment"
+        android:label="Login" />
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.loran.shiftcaremanager.ui.home.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/patientsFragment"
+        android:name="com.loran.shiftcaremanager.ui.patients.PatientsFragment"
+        android:label="Patients" />
+
+    <fragment
+        android:id="@+id/shiftsFragment"
+        android:name="com.loran.shiftcaremanager.ui.shifts.ShiftsFragment"
+        android:label="Tasks" />
+
+    <fragment
+        android:id="@+id/shiftLogsFragment"
+        android:name="com.loran.shiftcaremanager.ui.shiftlogs.ShiftLogsFragment"
+        android:label="Shifts" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.loran.shiftcaremanager.ui.profile.ProfileFragment"
+        android:label="Profile" />
+
+    <fragment
+        android:id="@+id/patientDetailsFragment"
+        android:name="com.loran.shiftcaremanager.ui.patients.PatientDetailsFragment"
+        android:label="Patient Details" />
+
+</navigation>
